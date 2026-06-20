@@ -4,10 +4,10 @@ Uma calculadora de linha de comando escrita em Python.
 
 ## Funcionalidades
 
-- Soma de dois numeros
-- Subtração de dois numeros
-- Multiplicação de dois numeros
-- Divisão de dois numeros
+- Soma de dois números
+- Subtração de dois números
+- Multiplicação de dois números
+- Divisão de dois números
 
 ## Como usar
 
@@ -15,7 +15,7 @@ Uma calculadora de linha de comando escrita em Python.
 python calculadora.py
 ```
 
-## Exempos de uso
+## Exemplos de uso
 
 ```
 Digite a operação (+, -, *, /): +
@@ -24,6 +24,6 @@ Digite o segundo numero: 5
 Resultado: 15
 ```
 
-## Requisistos
+## Requisitos
 
 - Python 3.6 ou superior
